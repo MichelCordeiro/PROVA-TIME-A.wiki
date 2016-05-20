@@ -1,4 +1,4 @@
-# Prova Prática
+# Prova Prática - Hackathon
 
 Vocês deverão apresentar 4 frentes de trabalho para um mesmo produto. Estas serão:
 
@@ -40,8 +40,13 @@ Deverá conter a funcionalidade:
 # AVISO
 
 * As tecnologias de base de dados e recursos de Front-End ficarão ao critério das equipes;
-* Serão considerados os diferencias adicionais ao que foi solicitado;
-* O produto deverá funcionar e contabilizará pontos do time;
-* O código será avaliado e contabilizará pontos por candidato;
-* Reunião de alinhamento de prova: dia 20/05/2016 as 12h - TIME A
+* Fica ao critério dos times definir quais frameworks JavaEE irão utilizar;
+* Serão considerados como diferencias, recursos adicionais ao que foi solicitado;
+* Tudo que for feito contará pontos sendo a maior pontuação para o software funcionando;
+* Cada membro do time será avaliado dentro das vagas que se candidatou e no quanto foi além;
+* A duração da prova será da segunda dia **23/05 ao dia 30/05**;
+* Os times receberão a agenda de horários para apresentação do produto na segunda dia 30/05;
+* Disponibilizaremos laboratórios com internet caso as equipes queiram se encontrar no CEUMA. O ambiente de desenvolvimento fica por conta de cada membro do time. Para usar este recurso o time deverá solicitar com antecedência para agendarmos um laboratório;
+* O projeto deve sofrer commits ao longo da semana e não deve ter tudo commitado de uma só vez;
+
 
